@@ -1,0 +1,41 @@
+body {
+    margin: 0;
+    display: flex;
+    justify-content: center;
+    height: 100vh;
+    align-items: center;
+    background-color:gray;
+    color: lightcyan;
+    font-family: cursive;
+}
+
+.container {
+    text-align: center;
+    width: 500px;
+    position: relative;
+
+}
+
+.counter {
+    font-size: 50px;
+}
+
+.loading-bar-back {
+    position: absolute;
+    height: 10px;
+    background-color: blanchedalmond;
+    width: 100%;
+    border-radius: 10px;
+    border: none;
+}
+
+.loading-bar-front {
+     position: absolute;
+    height: 10px;
+    background-color: burlywood;
+    width: 100%;
+    border-radius: 10px;
+    border: none;
+
+
+}
